@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Environment files (never commit secrets)
+.env
+.env.local
+.env.*.local
+
+# The protected site content — designers drop their build here locally
+# but typically don't commit it to the auth-wrapper repo.
+# If you want to commit the site, remove this line.
+site/*
+!site/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
